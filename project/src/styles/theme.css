@@ -1,0 +1,33 @@
+/* PALETTE — cambia qui i colori dell'intero sito.
+   Ispirata ai blu di Chefchaouen nella foto di Claudia. */
+:root {
+  --color-primary: #012dae;
+  --color-primary-soft: #2857bf;
+  --color-primary-strong: #142b68;
+  --color-secondary: #dcebff;
+  --color-secondary-soft: #e9f0ff;
+  --color-secondary-faint: #f3f6fe;
+  --color-accent: #f4e7b8;
+  --color-background: #f8f6ed;
+  --color-background-soft: #e9f0ff;
+  --color-text: #142b68;
+  --color-text-inverse: #f8f6ed;
+  --color-text-muted: #435782;
+  --color-text-muted-inverse: #dcebff;
+  --color-line: #ccd6ea;
+  --color-line-strong: #93a8d2;
+  --color-line-inverse: #849cdb;
+  --color-overlay: #091944;
+  --color-shadow: #081d48;
+  --color-white: #ffffff;
+  --font-sans: "Arial", "Helvetica Neue", sans-serif;
+  --font-display: "Arial", "Helvetica Neue", sans-serif;
+  --font-serif: "Georgia", serif;
+  --container-max: 74rem;
+  --section-padding: clamp(3rem, 6vw, 6rem);
+  --radius-sm: 0.55rem;
+  --radius-md: 0.9rem;
+  --radius-lg: 1.25rem;
+  --radius-pill: 999px;
+  --color-about-background: #688eb5;
+}
