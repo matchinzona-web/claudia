@@ -27,10 +27,11 @@ export const videoProjects: VideoProject[] = [
     title: "Sapori e dettagli",
     category: "Food & Drink",
     cover: {
-      src: "/images/demo-7243881.jpg",
+      src: "/images/demo-7243881.png",
       alt: "Piatti serviti al ristorante, copertina dimostrativa",
     },
-    reelUrl: "https://www.instagram.com/reel/DdZ0c3fRCqg/",
+    reelUrl:
+      "https://www.instagram.com/reel/DTnX7cmiMhe/?hvrq=eHM5bDZ2cmYzazh5",
     demo: false,
   },
   {
