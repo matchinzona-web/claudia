@@ -5,7 +5,7 @@ export const site = {
   tagline: "Ogni brand ha una storia. Io la trasformo in contenuti.",
   // Compila con il dominio effettivo prima di indicizzare il sito.
   url: "",
-  demo: true,
+  demo: false,
   hero: {
     poster: "/images/claudia-cover.jpeg",
     // Quando hai il video, inseriscilo in public/videos e imposta '/videos/hero.mp4'.
