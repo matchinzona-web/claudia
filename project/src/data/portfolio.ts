@@ -35,17 +35,6 @@ export const videoProjects: VideoProject[] = [
     demo: false,
   },
   {
-    id: "beauty",
-    title: "Rituali di bellezza",
-    category: "Beauty",
-    cover: {
-      src: "/images/demo-5069463.jpg",
-      alt: "Trattamento estetico, copertina dimostrativa",
-    },
-    reelUrl: "https://www.instagram.com/reel/DePlpolSruG/",
-    demo: false,
-  },
-  {
     id: "fashion",
     title: "Storie di stile",
     category: "Fashion & Lifestyle",
@@ -67,6 +56,17 @@ export const videoProjects: VideoProject[] = [
     },
     reelUrl:
       "https://www.instagram.com/reel/DfkBwuROF-N/?hvrq=MWV5MjlmemJhcmdieA==",
+    demo: false,
+  },
+  {
+    id: "beauty",
+    title: "Rituali di bellezza",
+    category: "Beauty",
+    cover: {
+      src: "/images/demo-5069463.jpg",
+      alt: "Trattamento estetico, copertina dimostrativa",
+    },
+    reelUrl: "https://www.instagram.com/reel/DePlpolSruG/",
     demo: false,
   },
 ];
