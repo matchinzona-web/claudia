@@ -58,7 +58,7 @@ export const videoProjects: VideoProject[] = [
   },
   {
     id: "business",
-    title: "Dietro le quinte",
+    title: "Crescita social",
     category: "Business",
     cover: {
       src: "/images/luca.jpeg",
